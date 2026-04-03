@@ -1,0 +1,55 @@
+:root {
+  --color-primary: #0f766e;
+  --color-accent: #f59e0b;
+  --color-support: #2563eb;
+  --color-ink: #111827;
+  --color-paper: #f8fafc;
+
+  --font-title: 'Noto Sans SC', 'Microsoft YaHei', sans-serif;
+  --font-body: 'Noto Sans SC', 'Microsoft YaHei', sans-serif;
+  --font-slogan: 'Montserrat', 'Noto Sans SC', sans-serif;
+  --font-brand: 'Playfair Display', 'Times New Roman', serif;
+
+  --line-height-title: 1.2;
+  --line-height-body: 1.65;
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+
+  --shadow-soft: 0 10px 30px rgba(17, 24, 39, 0.08);
+  --shadow-strong: 0 16px 40px rgba(17, 24, 39, 0.14);
+
+  --container-width: 1280px;
+  --section-space: clamp(3.5rem, 8vw, 6.5rem);
+  --nav-height: 74px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  min-height: 100%;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--color-ink);
+  background: var(--color-paper);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: var(--line-height-body);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
